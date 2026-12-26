@@ -7,7 +7,6 @@ var totalWaterContent =0;
 
 var activeIngredients = [];
 
-//tgktigktgiktigktgikgitg
 
 var ingredientSelect = document.getElementById("ingredientSelect");
 
